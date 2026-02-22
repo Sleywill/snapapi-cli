@@ -1,0 +1,14 @@
+{
+  "name": "snapapi-cli",
+  "version": "1.0.0",
+  "description": "CLI for SnapAPI — capture screenshots, generate PDFs, extract web data",
+  "bin": {
+    "snapapi": "./bin/snapapi.js"
+  },
+  "keywords": ["screenshot", "pdf", "cli", "api", "playwright", "headless", "web", "capture", "screenshot-api"],
+  "author": "snapapi.pics",
+  "license": "MIT",
+  "homepage": "https://snapapi.pics",
+  "repository": {"type": "git", "url": "https://github.com/Sleywill/snapapi-cli"},
+  "engines": {"node": ">=16"}
+}
